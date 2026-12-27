@@ -11488,6 +11488,15 @@
       "category": "Utilities",
       "detect": { "type": "decky-plugin", "names": ["Context Sorter"] },
       "asset": { "include": [".zip"], "exclude": ["source"] }
+    },
+    {
+      "id": "screenblank",
+      "name": "ScreenBlank",
+      "description": "Turns the Steam Deck screen off while the controller keeps working normally.",
+      "repo": "brunocasado/decky-screen-blank",
+      "category": "Utilities",
+      "detect": { "type": "decky-plugin", "names": ["ScreenBlank"] },
+      "asset": { "include": [".zip"], "exclude": ["source"] }
     }
   ]
 }
